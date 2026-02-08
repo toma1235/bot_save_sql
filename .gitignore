@@ -1,0 +1,15 @@
+# Configurazione sensibile (NON caricare mai il tuo Token!)
+config.py
+
+# File temporanei di Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambiente virtuale (se ne usi uno)
+venv/
+.env
+
+# File di sistema
+.DS_Store
+Thumbs.db
